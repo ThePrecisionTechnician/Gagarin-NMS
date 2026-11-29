@@ -28,11 +28,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.6.10](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.6.10) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.6.10 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.6.10 in Launcher. |
+| [Standard 1.7.0](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.0) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.0 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.0 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.6.10 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.10) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.10).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.0 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.0) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.0).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -161,7 +161,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.6.10.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.6.10/GAGARIN_NMS_v1.6.10.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.7.0.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.0/GAGARIN_NMS_v1.7.0.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -208,12 +208,19 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.6.10.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.7.0.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
 
 ## Changelog
+
+### [v1.7.0 — Wiring & Parts Drawer](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.0)
+
+- Hold **Shift** while placing a wire or supply pipe to bypass snapping. Hold **Ctrl** to step a supply pipe’s angle, or hold **Ctrl + Shift** to step the angle without snapping to a socket. Teleport cables still require valid sockets.
+- Supply pipes placed from **Parts** behave like decorative objects. Set length in **Wiring**, then scale proportionally in **Transform**. Moving a duplicate leaves nearby pipes in place.
+- Fixed the meshes for all three Hanging Cables variants.
+- **Parts → Appearance** adds **Opaque background** with 15% transparency and **Automatic**, **Light**, or **Dark** text. Builder remembers these settings.
 
 ### [v1.6.10 — Save Manager & What's New](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.6.10)
 
