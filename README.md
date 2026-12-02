@@ -30,11 +30,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.7.2](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.2) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.2 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.2 in Launcher. |
+| [Standard 1.7.3](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.3) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.3 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.3 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.2 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.2) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.2).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.3 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.3) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.3).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -144,7 +144,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 - **Station references:** choose Modern, Classic or Pirate stations, or the Space Anomaly, as reference environments for checking build scale and placement.
 - **Interaction zones:** toggle proximity-switch and tractor-beam activation boundaries.
 - **Import organization:** F2 renaming for prefab groups, 3D models and images, with hover highlights and session persistence.
-- **Parts catalog:** 1,915 in-game parts with their models, icons, and names in 17 languages, plus search, groups, and favourites.
+- **Parts catalog:** 1,894 in-game parts with their models, icons, and names in 17 languages, plus search, groups, and favourites.
 - **Corvette interiors:** styled module variants, cached thumbnails and a view-only ceiling cutaway for editing inside habs and walkways. Native tiny-hab assemblies retain their appearance and move together.
 - **Building tools:** snapping, move/rotate/scale controls, free placement, mirroring, curved placement, and reusable multi-part prefabs.
 - **Single-part placement:** pick a part or variant and click to place it once; the new part or assembly remains selected for immediate movement.
@@ -163,7 +163,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.7.2.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.2/GAGARIN_NMS_v1.7.2.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.7.3.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.3/GAGARIN_NMS_v1.7.3.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -210,12 +210,20 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.7.2.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.7.3.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
 
 ## Changelog
+
+### [v1.7.3 — Corvette Snapping and Parts](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.3)
+
+- Landing bays automatically switch between standard and Z-mount when you snap them to opposite ends of a hab. This works when placing a new bay and when dragging one that is already placed.
+- Restored the native snap pose where landing-bay and cockpit sockets share the same position. The mouse wheel can cycle the available snap orientations.
+- Select a single part before choosing another from the Parts catalog to place the new part at the same position, rotation, and scale.
+- Restored the Arachnid Thruster to Corvette Thrusters, corrected mirroring for several Corvette parts, and refreshed misleading thumbnails. Duplicate raw hull variants are hidden from normal catalog browsing and still load in existing builds.
+- Corvette JSON exports preserve the existing PPB header and galactic address from imported ships.
 
 ### [v1.7.2 — Save Manager and JSON Export](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.2)
 
