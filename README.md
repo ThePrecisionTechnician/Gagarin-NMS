@@ -4,11 +4,13 @@ A free base editor for **No Man's Sky**. Build a base in the app, then load it i
 
 **[Download the latest GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** to choose, download and install Builder editions and Gagarin-Titov from one place. The download link stays the same when the launcher updates.
 
-## GAGARIN Launcher 1.0.8
+## GAGARIN Launcher 1.0.9
+
+**Launch item** has a forest-green background and white text. The Launcher opens in a wider window so the main controls have more room.
 
 **GAGARIN a KDY Production**
 
-**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.8/GAGARIN_Launcher_Setup_v1.0.8.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.8)
+**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.9/GAGARIN_Launcher_Setup_v1.0.9.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.9)
 
 Choose any combination of **Standard Builder**, **Compact 1K Standalone**, **Full Resolution Standalone**, and **[Gagarin-Titov](https://github.com/ThePrecisionTechnician/Gagarin-Titov)**. The launcher downloads, verifies and extracts numbered archive parts automatically, with separate Builder folders and pause/resume, update, repair and launch controls. Every product row links to its repository for more details. Nothing is checked by default. Catalog refresh and language changes preserve your current choices, including an empty selection. The dark **Language** menu offers all **17 Gagarin NMS languages**, remembers your choice and updates controls, ordinary status messages and F1 / Instructions immediately.
 
@@ -216,6 +218,11 @@ Get-FileHash 'GAGARIN_NMS_v1.7.3.zip' -Algorithm SHA256
 The resulting hash must match the value in the release notes.
 
 ## Changelog
+
+### [Launcher 1.0.9 — Launch Button and Layout](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.9)
+
+- A forest-green **Launch item** button makes the normal launch action easier to find.
+- The Launcher opens at 1,400 px wide when the screen has room.
 
 ### [v1.7.3 — Corvette Snapping and Parts](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.3)
 
