@@ -32,11 +32,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.7.3](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.3) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.3 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.3 in Launcher. |
+| [Standard 1.7.4](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.4) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.4 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.4 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.3 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.3) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.3).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.4 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.4) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.4).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -165,7 +165,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.7.3.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.3/GAGARIN_NMS_v1.7.3.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.7.4.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.4/GAGARIN_NMS_v1.7.4.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -212,7 +212,7 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.7.3.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.7.4.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
@@ -223,6 +223,15 @@ The resulting hash must match the value in the release notes.
 
 - A forest-green **Launch item** button makes the normal launch action easier to find.
 - The Launcher opens at 1,400 px wide when the screen has room.
+
+### [v1.7.4 — Scene Labels and Faster Editing](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.4)
+
+- Scene / Parts can show names, base IDs, or both. Hold a label button for one second to use that format in the viewport. Row actions appear on hover, and active locks stay visible.
+- Scene categories are uppercase. Custom groups stay above the categories, and Ctrl+G prompts for a new group name. Scene filters and sorting are remembered. File > View has an optional One category at a time setting for the Parts catalog, off by default.
+- Ctrl+S saves to the project's last saved file. A project without a file opens Save As.
+- Drag Transform or Mirror values to adjust them. Double-click to type, then click away to apply the value.
+- Compatible snap points are marked in green. When a placement has multiple snap options, a counter shows the active one as you scroll.
+- Custom Corvette interiors use hidden walkway anchors at 2.5% scale. The anchors stay attached when you resize the interior and are excluded from normal snapping. Corrected mirror facing for the top and bottom Aeron Drive mounts.
 
 ### [v1.7.3 — Corvette Snapping and Parts](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.3)
 
