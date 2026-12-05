@@ -32,11 +32,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.7.6](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.6) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.6 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.6 in Launcher. |
+| [Standard 1.7.7](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.7) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.7 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.7 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.6 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.6) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.6).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.7 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.7) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.7).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -165,7 +165,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.7.6.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.6/GAGARIN_NMS_v1.7.6.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.7.7.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.7/GAGARIN_NMS_v1.7.7.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -212,7 +212,7 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.7.6.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.7.7.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
@@ -223,6 +223,14 @@ The resulting hash must match the value in the release notes.
 
 - **Restart to update** pulses gold once the Launcher update is downloaded and verified.
 - The progress bar reaches 100% when every selected operation succeeds.
+
+### [v1.7.7 — Group Editing and Corvette Mirroring](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.7)
+
+- Right-click **Add to group…** to browse and lock collapsible groups. Drag a part onto another group, **Ungrouped**, or **Add selection to new group**. Hovering over a part row shows a cyan outline.
+- Drag and reorder parts in Scene / Parts while keeping the ship's saved object order. **Select → Replace part…** is available again for one or several selected parts.
+- Automatic measurement includes the build when the player is also selected. Imported models and pictures have distinct row colors.
+- Walkthrough clears the low opening where the Alloy Doorway overlaps the Internal Door on the Lancer Class Pursuit.
+- Corrected the mirror axis for Small Vent, Ducting Outlet, both Aeron Diffuser entries, the Limos-class Generator, and B_SHL_D.
 
 ### [v1.7.6 — Walkthrough and Paint Fixes](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.6)
 
