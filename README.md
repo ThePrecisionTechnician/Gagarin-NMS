@@ -4,13 +4,13 @@ A free base editor for **No Man's Sky**. Build a base in the app, then load it i
 
 **[Download the latest GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** to choose, download and install Builder editions and Gagarin-Titov from one place. The download link stays the same when the launcher updates.
 
-## GAGARIN Launcher 1.0.9
+## GAGARIN Launcher 1.0.10
 
-**Launch item** has a forest-green background and white text. The Launcher opens in a wider window so the main controls have more room.
+The regular **Update** button uses the Kuat Drive Yards Discord button color. Each program with an update has a gold pulse on its **Latest version** number. **Launcher updates** pulses gold when a newer Launcher is available, including when it is ready to restart.
 
 **GAGARIN a KDY Production**
 
-**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.9/GAGARIN_Launcher_Setup_v1.0.9.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.9)
+**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.10/GAGARIN_Launcher_Setup_v1.0.10.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.10)
 
 Choose any combination of **Standard Builder**, **Compact 1K Standalone**, **Full Resolution Standalone**, and **[Gagarin-Titov](https://github.com/ThePrecisionTechnician/Gagarin-Titov)**. The launcher downloads, verifies and extracts numbered archive parts automatically, with separate Builder folders and pause/resume, update, repair and launch controls. Every product row links to its repository for more details. Nothing is checked by default. Catalog refresh and language changes preserve your current choices, including an empty selection. The dark **Language** menu offers all **17 Gagarin NMS languages**, remembers your choice and updates controls, ordinary status messages and F1 / Instructions immediately.
 
@@ -32,11 +32,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.7.4](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.4) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.4 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.4 in Launcher. |
+| [Standard 1.7.6](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.6) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.6 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.6 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.4 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.4) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.4).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.6 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.6) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.6).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -165,7 +165,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.7.4.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.4/GAGARIN_NMS_v1.7.4.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.7.6.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.6/GAGARIN_NMS_v1.7.6.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -212,12 +212,25 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.7.4.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.7.6.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
 
 ## Changelog
+
+### [v1.7.6 — Walkthrough and Paint Fixes](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.6)
+
+- Snapped Corvette stairs open the lower ceiling and upper floor. Fixed invisible collision at Vantage and Thunderbird landing-bay joints.
+- Supported Corvette and freighter fixtures light automatically in Walkthrough. Powered fixtures can light during the day.
+- Paint collapses for fixed-color selections, including the Upholstered Chair, and restores its previous state on a paintable selection.
+- Right-click replacement is limited to already selected parts. Number decals have quick variants, and Space Station placement and replacement preserve the intended transforms.
+- Plain left-click replaces the selection. Adjacent selected Scene rows share an outline, group actions appear on hover, active locks stay visible, and part tooltips show catalog categories.
+- Transform gizmos are easier to see close up and against geometry.
+
+### [Launcher 1.0.10 — Update Button Highlight](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.10)
+
+- The regular **Update** button uses the Kuat Drive Yards Discord button color. Gold pulses mark available version numbers and Launcher self-updates.
 
 ### [Launcher 1.0.9 — Launch Button and Layout](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.9)
 
