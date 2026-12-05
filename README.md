@@ -4,13 +4,13 @@ A free base editor for **No Man's Sky**. Build a base in the app, then load it i
 
 **[Download the latest GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** to choose, download and install Builder editions and Gagarin-Titov from one place. The download link stays the same when the launcher updates.
 
-## GAGARIN Launcher 1.0.10
+## GAGARIN Launcher 1.0.11
 
-The regular **Update** button uses the Kuat Drive Yards Discord button color. Each program with an update has a gold pulse on its **Latest version** number. **Launcher updates** pulses gold when a newer Launcher is available, including when it is ready to restart.
+The regular **Update** button uses the Kuat Drive Yards Discord button color. Each program with an update has a gold pulse on its **Latest version** number. **Restart to update** pulses gold after the Launcher downloads and verifies its update. The progress bar fills completely when all selected operations succeed.
 
 **GAGARIN a KDY Production**
 
-**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.10/GAGARIN_Launcher_Setup_v1.0.10.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.10)
+**[Download the launcher EXE](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-stable/GAGARIN_Launcher.exe)** · [Setup ZIP](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/launcher-v1.0.11/GAGARIN_Launcher_Setup_v1.0.11.zip) · [Release notes and checksums](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.11)
 
 Choose any combination of **Standard Builder**, **Compact 1K Standalone**, **Full Resolution Standalone**, and **[Gagarin-Titov](https://github.com/ThePrecisionTechnician/Gagarin-Titov)**. The launcher downloads, verifies and extracts numbered archive parts automatically, with separate Builder folders and pause/resume, update, repair and launch controls. Every product row links to its repository for more details. Nothing is checked by default. Catalog refresh and language changes preserve your current choices, including an empty selection. The dark **Language** menu offers all **17 Gagarin NMS languages**, remembers your choice and updates controls, ordinary status messages and F1 / Instructions immediately.
 
@@ -218,6 +218,11 @@ Get-FileHash 'GAGARIN_NMS_v1.7.6.zip' -Algorithm SHA256
 The resulting hash must match the value in the release notes.
 
 ## Changelog
+
+### [Launcher 1.0.11 — Restart Highlight and Progress Bar](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/launcher-v1.0.11)
+
+- **Restart to update** pulses gold once the Launcher update is downloaded and verified.
+- The progress bar reaches 100% when every selected operation succeeds.
 
 ### [v1.7.6 — Walkthrough and Paint Fixes](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.6)
 
