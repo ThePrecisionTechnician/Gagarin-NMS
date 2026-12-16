@@ -32,11 +32,11 @@ Use the **[GAGARIN Launcher](https://github.com/ThePrecisionTechnician/Gagarin-N
 
 | Edition | No Man's Sky installation | Download |
 |---|---|---|
-| [Standard 1.7.9](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.9) | Required for game assets | About 574 MB, one ZIP |
-| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.7.9 in Launcher. |
-| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.7.9 in Launcher. |
+| [Standard 1.8.0](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.8.0) | Required for game assets | About 574 MB, one ZIP |
+| [Compact 1K Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.6.5) | Not required | About 5.88 GB, three parts for first install. Update to 1.8.0 in Launcher. |
+| [Full Resolution Standalone 1.6.5](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.6.5) | Not required | About 15.45 GB, eight parts for first install. Update to 1.8.0 in Launcher. |
 
-**No Man's Sky Installation Not Required** for either standalone edition. The 1.7.9 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.7.9) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.7.9).
+**No Man's Sky Installation Not Required** for either standalone edition. The 1.8.0 app updates reuse the 1.6.5 asset packs. See the [Compact 1K update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/compact-v1.8.0) and [Full Resolution update](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/fullres-v1.8.0).
 
 Compact Standalone retains all 117,602 resources from the full standalone edition. Eligible textures use original authored mip levels up to 1K; geometry and material logic are unchanged. Higher-resolution detail requires the full-resolution assets.
 
@@ -165,7 +165,7 @@ Explore the workspace and creation tools. Click any screenshot to view it at ful
 
 ## Install
 
-1. For the Standard edition, download [`GAGARIN_NMS_v1.7.9.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.7.9/GAGARIN_NMS_v1.7.9.zip). For either standalone edition, download every numbered part using its instructions above.
+1. For the Standard edition, download [`GAGARIN_NMS_v1.8.0.zip`](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/download/v1.8.0/GAGARIN_NMS_v1.8.0.zip). For either standalone edition, download every numbered part using its instructions above.
 2. Extract the Standard ZIP with 7-Zip or Windows File Explorer. Use 7-Zip or WinRAR for either standalone multipart archive.
 3. Run `GAGARIN_NMS\\GAGARIN NMS.exe`.
 
@@ -212,7 +212,7 @@ Engine configuration, updater settings and session/recovery files retain their p
 The release notes include the SHA-256 checksum for the archive. In PowerShell, run:
 
 ```powershell
-Get-FileHash 'GAGARIN_NMS_v1.7.9.zip' -Algorithm SHA256
+Get-FileHash 'GAGARIN_NMS_v1.8.0.zip' -Algorithm SHA256
 ```
 
 The resulting hash must match the value in the release notes.
@@ -223,6 +223,12 @@ The resulting hash must match the value in the release notes.
 
 - **Restart to update** pulses gold once the Launcher update is downloaded and verified.
 - The progress bar reaches 100% when every selected operation succeeds.
+
+### [v1.8.0 — Fossil Mirroring and Scale Override](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.8.0)
+
+- Fossil mirroring reflects the placement and attachment directions of bones and display pieces. Imported fossil previews show the correct bone.
+- Override beside Scale allows smaller sizes on parts with functional minimums. Turning it off restores the minimum size.
+- The wider Scale field shows more digits. Move, Rotate, Scale and Override use a compact layout.
 
 ### [v1.7.9 — Draco Imports and Builder Preferences](https://github.com/ThePrecisionTechnician/Gagarin-NMS/releases/tag/v1.7.9)
 
